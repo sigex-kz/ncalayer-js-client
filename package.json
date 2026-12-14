@@ -19,7 +19,7 @@
   "homepage": "https://github.com/sigex-kz/ncalayer-js-client#readme",
   "main": "ncalayer-client.js",
   "devDependencies": {
-    "@stylistic/eslint-plugin": "^5.10.0",
+    "@stylistic/eslint-plugin": "^6.1.0",
     "@typescript/native": "npm:typescript@^7.0.2",
     "confusing-browser-globals": "^1.0.11",
     "eslint": "^10.13.0",
